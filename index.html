@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Yörem Menü</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🍕 Yörem Menü</h1>
+  <p>Lahmacun • Pide • Pizza • İçecek</p>
+</header>
+
+<div id="menu"></div>
+
+<!-- Sepet Butonu -->
+<button class="cart-btn" onclick="openCart()">
+  🛒 Sepet (<span id="cartCount">0</span>)
+</button>
+
+<!-- Sepet Modal -->
+<div id="cartModal" class="cart-modal">
+  <div class="cart-box">
+    <h2>Sepetim</h2>
+    <ul id="cartList"></ul>
+    <p id="totalPrice"></p>
+
+    <button class="whatsapp-order" onclick="sendCart()">
+      WhatsApp'tan Sipariş Ver
+    </button>
+
+    <button class="close-btn" onclick="closeCart()">
+      Kapat
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
